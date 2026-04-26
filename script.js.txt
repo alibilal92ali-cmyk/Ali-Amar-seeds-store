@@ -1,0 +1,3 @@
+function order() {
+  window.open("https://wa.me/923088663192", "_blank");
+}

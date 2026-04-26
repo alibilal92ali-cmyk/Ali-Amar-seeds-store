@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ali Amar Seeds Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌱 Ali Amar Seeds Store</h1>
+<p>Best Quality Seeds All Over Pakistan</p>
+
+<h2>Our Products</h2>
+
+<div class="product">
+  <h3>Wheat Seeds</h3>
+  <p>High yield seeds</p>
+  <button onclick="order()">Order Now</button>
+</div>
+
+<div class="product">
+  <h3>Tomato Seeds</h3>
+  <p>Best for summer</p>
+  <button onclick="order()">Order Now</button>
+</div>
+
+<h2>Contact Us</h2>
+<p>WhatsApp: 0300-XXXXXXX</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
